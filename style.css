@@ -1,0 +1,43 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2B2D42;
+    color:#E86A92;
+    margin: 20px;  
+    text-align:center
+}
+h1 {
+    background-color:#F7E733;
+    
+}
+
+p, ul, ol, table{
+    max-width:600px;
+    margin: 0 auto 1em auto;
+    text-align: left
+}
+
+table {
+    background-color:darkgreen;
+    color:pink;
+    width: 40%;
+
+}
+
+th, td {
+    background-color: rgba(32, 73, 17, 0.743);
+    border: 3px solid rgb(171, 108, 116);
+
+}
+
+a {
+    color: yellow;
+}
+
+a:hover {
+    color:green;
+}
+
+img {
+    width: 400px;
+}
+
